@@ -1,6 +1,5 @@
 ```
-incoming: https://blocktransfer.org/ref/taxes/2025/notice.pdf
-PDF: https://blocktransfer.org/ref/treasury/us/1.pdf
+in re: https://blocktransfer.org/ref/taxes/2025/notice.pdf
 ```
 
 ### Declaration Under Penalty of Perjury (28 U.S.C. § 1746)
