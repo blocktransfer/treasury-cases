@@ -1,10 +1,5 @@
 ```
-Date: November 13, 2026
-To: Internal Revenue Service
-From: BlockTrans Syndicate / John Wooten
-
-Tax Form / Period: Form 1120-S (Tax Year 2025)
-Supporting Case Files (Attached): https://wooten.link/_2
+incoming: https://blocktransfer.org/ref/taxes/2025/notice.pdf
 PDF: https://blocktransfer.org/ref/treasury/us/1.pdf
 ```
 
