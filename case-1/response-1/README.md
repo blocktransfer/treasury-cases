@@ -1,14 +1,6 @@
-# Response 4: In re Letter 1382C, Notice 0234109336
-
-Date: November 13, 2026  
-To: Internal Revenue Service  
-From: BlockTrans Syndicate / John Wooten  
-Matter: Response to Letter 1382C (dated October 14, 2026) regarding Notice CP162A (Notice 0234109336)  
-Tax Form / Period: Form 1120-S (Tax Year 2025)  
-Submission Channel: IRS Document Upload Tool  
-Supporting Case Files: https://wooten.link/_2
-
----
+```
+in re: https://blocktransfer.org/ref/taxes/2025/notice.pdf
+```
 
 ### Declaration Under Penalty of Perjury (28 U.S.C. § 1746)
 
@@ -22,7 +14,7 @@ Executed on November 13, 2026.
 
 Dear Service Representative,
 
-Thank you for your Letter 1382C dated October 14, 2026, requesting proof of postmark following the Service's extended review of our Form 843 claim for abatement. 
+Thank you for your Letter 1382C dated October 14, 2026, requesting proof of postmark following the Service's extended review of our Form 843 claim for abatement.
 
 This response provides a comprehensive factual statement and legal explanation demonstrating that:
 1. The 2025 Form 1120-S was timely deposited and hand-canceled in U.S. mail on the statutory due date (March 16, 2026) pursuant to 26 U.S.C. § 7502(a);
@@ -34,14 +26,14 @@ This response provides a comprehensive factual statement and legal explanation d
 
 ## Factual Narrative of Timely Mailing and Postal Circumstances
 
-On the statutory filing deadline of March 16, 2026, I personally traveled to the local United States Postal Service (USPS) retail facility to mail the completed Form 1120-S. 
+On the statutory filing deadline of March 16, 2026, I personally traveled to the local United States Postal Service (USPS) retail facility to mail the completed Form 1120-S.
 
-Before departing for the post office, I weighed the envelope at home on a digital food scale. After applying a standard single first-class postage stamp, the scale indicated that the parcel weighed slightly over one ounce, requiring an additional ounce of postage. Upon arriving at the post office, I requested that the retail postal clerk hand-cancel the envelope and purchased the supplemental one-ounce postage unit for $0.29 in cash. 
+Before departing for the post office, I weighed the envelope at home on a digital food scale. After applying a standard single first-class postage stamp, the scale indicated that the parcel weighed slightly over one ounce, requiring an additional ounce of postage. Upon arriving at the post office, I requested that the retail postal clerk hand-cancel the envelope and purchased the supplemental one-ounce postage unit for $0.29 in cash.
 
 The physical layout of the postal service counter made photographic capture impossible:
 - The customer service desk was recessed, leaving approximately two to three feet between myself and the clerk.
 - Directly between us stood a commercial, elevated parcel scale that reached the height of the partition wall, alongside a protruding customer writing ledge.
-- The postal clerk operated on a lowered counter surface positioned behind and below the apex of the scale. 
+- The postal clerk operated on a lowered counter surface positioned behind and below the apex of the scale.
 - While I directly observed the clerk apply the manual postmark stamp to the envelope on March 16, 2026, and immediately drop the canceled envelope into the outbound dispatch bin, the clerk's stamping surface was physically shielded by the scale and partition wall. In response to the Service's inquiry, it would have been physically impossible to extend a mobile device over the customer bar, over the commercial scale, and down into the clerk's restricted work area to photograph the envelope while it was being stamped.
 
 I retained the $0.29 cash register receipt in my vehicle console as a precaution. For approximately 75 days, no communication, deficiency notice, or inquiry was received from the Service. Because an ordinary first-class mailing would typically generate an inquiry within 30 to 60 days if lost or misdirected, I reasonably concluded that the return had been received and processed without incident. In late May 2026, while cleaning out my vehicle, I discarded the small paper cash receipt.
@@ -50,7 +42,7 @@ I retained the $0.29 cash register receipt in my vehicle console as a precaution
 ## Subsequent Notice, Telephone Inquiries, and Administrative Inconsistencies
 
 ### Late-June Receipt via Virtual Mailbox
-At all relevant times, the corporation maintained a commercial virtual mailbox service through PHYSICALADDRESS.COM, LLC. This established arrangement was previously documented in note 21 of our formal transfer-agent examination response (see [Examination Response #2, note 21](https://blocktransfer.org/ref/exams/2.pdf#page=11)). 
+At all relevant times, the corporation maintained a commercial virtual mailbox service through PHYSICALADDRESS.COM, LLC. This established arrangement was previously documented in note 21 of our formal transfer-agent examination response (see [Examination Response #2, note 21](https://blocktransfer.org/ref/exams/2.pdf#page=11)).
 
 The mail-handling log from PHYSICALADDRESS.COM, LLC confirms that the Service's initial [Notice CP162A](https://blocktransfer.org/ref/taxes/2025/notice.pdf) was not received by the virtual mailbox facility until late June 2026—well after the paper receipt had been discarded in ordinary course at the end of May. The mail log is corroborated by the documentation reproduced in Section VIII below.
 
@@ -74,13 +66,13 @@ Under no statutory or factual interpretation can BlockTrans Syndicate be assesse
 
 The Service's demand for the taxpayer to produce a "proof of postmark" or photographic evidence conflates substantive tax recordkeeping with the procedural mechanics of mail delivery.
 
-1. 26 U.S.C. § 6001 and 26 C.F.R. § 1.6001-1(a):  
+1. 26 U.S.C. § 6001 and 26 C.F.R. § 1.6001-1(a):
    Section 6001 authorizes the Secretary to require taxpayers to maintain records. Implementing Treasury Regulation § 1.6001-1(a) requires taxpayers to keep books or records sufficient to establish gross income, deductions, credits, or other items _required to be shown on the return_. The date, time, and physical method by which a return is transported to the post office is an extrinsic act of delivery; it is not an item reported _on_ Form 1120-S. Neither § 6001 nor § 1.6001-1 requires a taxpayer to generate, retain, or store duplicate postal receipts, photographs of counter workers, or copies of outbound postmarked envelopes.
-2. Retention Limitations Under § 1.6001-1(e):  
+2. Retention Limitations Under § 1.6001-1(e):
    Section 1.6001-1(e) governs the retention period of records _otherwise required_ by the regulations. Because a personal postal cash receipt is not a required accounting record under § 1.6001-1(a), discarding it after 75 days violates no statutory or regulatory recordkeeping mandate.
-3. The Operative Mark Governed by 26 U.S.C. § 7502(a):  
+3. The Operative Mark Governed by 26 U.S.C. § 7502(a):
    Under 26 U.S.C. § 7502(a)(1), when a document is delivered after the due date by U.S. mail, the date of the USPS postmark stamped on the cover in which the document is mailed is deemed the date of delivery. The legally operative artifact is the physical cancellation on the actual envelope delivered to and received by the Service, not a secondary receipt held by the sender.
-4. Certified and Registered Mail are Safe Harbors, Not Mandates:  
+4. Certified and Registered Mail are Safe Harbors, Not Mandates:
    While 26 U.S.C. § 7502(c) and 26 C.F.R. § 301.7502-1(c)(2) provide statutory safe harbors for registered and certified mail stubs, the Code nowhere prescribes registered or certified mail as the exclusive lawful method of depositing a return. Depositing first-class mail with prepaid postage on the statutory due date remains fully recognized under 26 U.S.C. § 7502(a).
 
 
@@ -104,9 +96,9 @@ Where physical postmark impressions are lost, discarded by the Service, or quest
    The Service's own instructions to examiners govern the evaluation of evidence when physical documents are unavailable:
    > _"Under the case law, uncontradicted statements which are not improbable or unreasonable should not be disregarded."_
    The manual explicitly directs examiners to weigh surrounding facts, recognize that oral or unsworn statements may be the only available evidence, and accept formal affidavits or declarations.
-2. 28 U.S.C. § 1746 Declarations:  
+2. 28 U.S.C. § 1746 Declarations:
    Congress provided in 28 U.S.C. § 1746 that unsworn declarations executed under penalty of perjury possess the legal force of a sworn affidavit. My sworn testimony regarding the March 16, 2026 hand-cancellation is uncontradicted, plausible, consistent across all filings (including Form 843 submitted in July 2026), and fully aligned with the March 30 transit date recorded on the IRS Account Transcript.
-3. Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)):  
+3. Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)):
    Congress codified the Taxpayer Bill of Rights into the Internal Revenue Code:
    - § 7803(a)(3)(D): _The Right to Challenge the IRS's Position and Be Heard._
    - § 7803(a)(3)(J): _The Right to a Fair and Just Tax System._
@@ -117,11 +109,11 @@ Where physical postmark impressions are lost, discarded by the Service, or quest
 
 Even if the Service were to conclude that timely mailing under 26 U.S.C. § 7502 cannot be conclusively established from its own missing envelope records, the penalty must be abated under the statutory reasonable-cause exception.
 
-1. Statutory Standard:  
+1. Statutory Standard:
    26 U.S.C. § 6699(a) provides that the late-filing penalty on an S corporation _shall not apply_ if it is shown that the failure is due to reasonable cause and not willful neglect.
-2. Ordinary Business Care and Prudence (26 C.F.R. § 301.6651-1(c)):  
-   Under Treasury Regulations and IRM § 20.1.1.3.2, reasonable cause is demonstrated where the taxpayer exercised ordinary business care and prudence in attempting to satisfy the filing obligation. 
-3. Taxpayer's Diligence:  
+2. Ordinary Business Care and Prudence (26 C.F.R. § 301.6651-1(c)):
+   Under Treasury Regulations and IRM § 20.1.1.3.2, reasonable cause is demonstrated where the taxpayer exercised ordinary business care and prudence in attempting to satisfy the filing obligation.
+3. Taxpayer's Diligence:
    The taxpayer did not neglect the deadline. The return was prepared, weighed on a home scale, transported in person to the post office on the statutory due date, supplemented with additional paid postage, and hand-canceled by a postal clerk. The small cash receipt was preserved for 75 days and only discarded when no notice arrived. When the late-notice was received in late June, the taxpayer promptly called the Service, followed instructions to file Form 843, and has consistently maintained a sworn account.
 
 This record represents the antithesis of willful neglect. Ordinary business care and prudence was exercised at every stage.
