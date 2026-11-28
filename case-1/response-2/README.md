@@ -71,7 +71,7 @@ The taxpayer recognizes that CAP does not provide a general forum to negotiate a
 
 ### Release to facilitate collection
 
-Under 26 USC 6343(a)(1)(B)[^usc-levy-release] and 26 CFR 301.6343-1(b)(2),[^cfr-levy-release] the Service must release all or part of a levy if it determines that doing so will help it collect the tax liability, rather than make eventual payment more difficult.
+Under 26 USC § 6343(a)(1)(B)[^usc-levy-release] and 26 CFR § 301.6343-1(b)(2),[^cfr-levy-release] the Service must release all or part of a levy if it determines that doing so will help it collect the tax liability, rather than make eventual payment more difficult.
 
 The taxpayer requests consideration of whether a full or partial release would facilitate collection by preventing otherwise avoidable costs and preserving the resources needed for compliance and payment.
 
@@ -130,9 +130,9 @@ BlockTrans Syndicate
 
 [^2025-taxes-and-licenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4.
 
-[^usc-levy-release]: 26 USC 6343(a)(1)(B), release of levy to facilitate collection, _available at_ https://uscode.house.gov/us/usc/119-136/t26/s6343/.
+[^usc-levy-release]: 26 USC § 6343(a)(1)(B), release of levy to facilitate collection, _available at_ https://uscode.house.gov/us/usc/119-136/t26/s6343/.
 
-[^cfr-levy-release]: 26 CFR 301.6343-1(b)(2), release of levy to facilitate collection, _available at_ https://www.ecfr.gov/current/title-26/section-301.6343-1.
+[^cfr-levy-release]: 26 CFR § 301.6343-1(b)(2), release of levy to facilitate collection, _available at_ https://www.ecfr.gov/current/title-26/section-301.6343-1.
 
 [^statutory-taxpayer]: 26 USC 6343(a)(1)(D), _available at_ https://uscode.house.gov/us/usc/119-136/t26/s6343/; 26 USC 7701(a)(1) and (14), including the introductory qualification concerning contrary statutory expression or manifest incompatibility with statutory intent, _available at_ https://uscode.house.gov/us/usc/t26/s7701/.
 
