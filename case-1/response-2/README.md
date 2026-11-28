@@ -37,7 +37,7 @@ Domain registrations must be renewed on their own deadlines. Domains used for we
 
 The taxpayer's financial statements document at least $2,250 in long-term, illiquid web-domain assets.[^2025-return-assets] Maintaining those assets requires timely renewal payments. The following page reports $556.53 in annual web-domain expenses,[^2025-domain-expenses] equivalent to an average monthly expense of $46.38 ($556.53 ÷ 12 = $46.3775, rounded to the nearest cent), independently of other operating expenses.
 
-The operating bank account statement below shows a balance of approximately $334.[^bank-account-balance] The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
+The operating bank account statement below shows a balance of approximately $334. The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
 
 ![Operating bank account statement showing a balance of approximately $334](statement.png)
 
@@ -129,8 +129,6 @@ BlockTrans Syndicate
 [^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Web Domains, _available at_ https://wooten.link/_4.
 
 [^2025-taxes-and-licenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4.
-
-[^bank-account-balance]: Taxpayer's operating bank-account screenshot, _available at_ https://github.com/blocktransfer/treasury-cases/blob/fbc62311a81ff0c8052bdc9c6a65bf32d9303dd2/case-1/CAP/statement.png.
 
 [^irm-cap-review]: IRM 8.24.1.2 and 8.24.1.3.8, Collection Appeals Program review, _available at_ https://www.irs.gov/irm/part8/irm_08-024-001.
 
