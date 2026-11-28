@@ -126,7 +126,7 @@ BlockTrans Syndicate
 
 [^2025-return-noncash-assets]: 2025 Form 1120-S, p. 9, fair market value of noncash assets, _available at_ https://wooten.link/_4#9.
 
-[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Web Domains, _available at_ https://wooten.link/_4.
+[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p. 10, Web Domains, _available at_ https://wooten.link/_4#10.
 
 [^2025-taxes-and-licenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4.
 
