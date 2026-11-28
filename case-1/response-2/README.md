@@ -65,7 +65,7 @@ The taxpayer requests that Appeals determine whether it can pay the disputed ass
 
 ### Scope of CAP review
 
-Under IRM 8.24.1.2 and 8.24.1.3.8,[^irm-cap-review] Appeals must consider whether the proposed or existing levy is appropriate in light of the applicable law, regulations, policy, procedures, and the facts of this case. The taxpayer asks Appeals to consider whether taking money  now would undermine the Service's ability to collect the liability later, and to direct corrective action if the levy is inappropriate.
+Under IRM 8.24.1.2 and 8.24.1.3.8, Appeals must consider whether the proposed or existing levy is appropriate in light of the applicable law, regulations, policy, procedures, and the facts of this case. The taxpayer asks Appeals to consider whether taking money  now would undermine the Service's ability to collect the liability later, and to direct corrective action if the levy is inappropriate.
 
 The taxpayer recognizes that CAP does not provide a general forum to negotiate alternative collection arrangements or determine the underlying liability. Any separate installment agreement or other collection alternative would be a matter for Collection under the relevant procedures. The availability of such arrangements may be relevant to the appropriateness of the action under review, but the relief sought here concerns the levy itself.
 
@@ -129,8 +129,6 @@ BlockTrans Syndicate
 [^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p. 10, Web Domains, _available at_ https://wooten.link/_4#10.
 
 [^2025-taxes-and-licenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4.
-
-[^irm-cap-review]: IRM 8.24.1.2 and 8.24.1.3.8, Collection Appeals Program review, _available at_ https://www.irs.gov/irm/part8/irm_08-024-001.
 
 [^usc-levy-release]: 26 USC 6343(a)(1)(B), release of levy to facilitate collection, _available at_ https://uscode.house.gov/us/usc/119-136/t26/s6343/.
 
