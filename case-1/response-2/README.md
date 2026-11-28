@@ -90,7 +90,7 @@ The taxpayer requests consideration of the actual economic hardship documented a
 
 ## Preservation of the status quo pending review
 
-The taxpayer requests prompt confirmation of the status of the CAP request and any applicable collection stay. IRM 5.1.9.4[^irm-cap-collection-stay] contains procedural conditions governing CAP requests in field collection, including circumstances under which collection may resume. The taxpayer requests that the Service identify the procedures applicable to the office handling this case and observe any stay required by those procedures.
+The taxpayer requests prompt confirmation of the status of the CAP request and any applicable collection stay. IRM 5.1.9.4 contains procedural conditions governing CAP requests in field collection, including circumstances under which collection may resume. The taxpayer requests that the Service identify the procedures applicable to the office handling this case and observe any stay required by those procedures.
 
 
 ## Requested determination
@@ -134,9 +134,7 @@ BlockTrans Syndicate
 
 [^corporate-levy-relief]: 26 CFR § 301.6343-1(b)(4)(i). See *Lindsay Manor Nursing Home, Inc. v. Commissioner*, 148 T.C. 235 (2017), _available at_ https://www.courtlistener.com/opinion/4563370/lindsay-manor-nursing-home-inc-v-commr/ (rejecting the corporate taxpayer's statutory argument), vacated as moot, No. 17-9002 (10th Cir. Mar. 27, 2018), _available at_ https://law.justia.com/cases/federal/appellate-courts/ca10/17-9002/17-9002-2018-03-27.html; *Seminole Nursing Home, Inc. v. Commissioner*, 12 F.4th 1150 (10th Cir. 2021), _available at_ https://law.justia.com/cases/federal/appellate-courts/ca10/20-9005/20-9005-2021-09-02.html (rejecting the same statutory argument and sustaining the regulation under *Chevron*). These decisions are cited to identify the arguments and their disposition, not as holdings in favor of corporate economic-hardship relief.
 
-[^loper-bright]: *Loper Bright Enterprises v. Raimondo*, 603 U.S. 369, 412 (2024), _available at_ https://www.law.cornell.edu/supremecourt/text/22-451. The Court expressly preserved the ordinary operation of statutory stare decisis for earlier holdings sustaining agency actions; the overruling of *Chevron* does not itself overturn *Seminole* or invalidate the Treasury regulation.
-
-[^irm-cap-collection-stay]: IRM 5.1.9.4, Collection Appeals Program procedures, _available at_ https://www.irs.gov/irm/part5/irm_05-001-009.
+[^loper-bright]: *Loper Bright Enterprises v. Raimondo*, 603 U.S. 369, 412 (2024). The Court expressly preserved the ordinary operation of statutory stare decisis for earlier holdings sustaining agency actions; the overruling of *Chevron* does not itself overturn *Seminole* or invalidate the Treasury regulation.
 
 ## Working notes — not part of the appeal submission
 
