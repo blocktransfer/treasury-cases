@@ -1,7 +1,7 @@
 ```
 title: Collection Appeal Request, Box 15 — Additional Pages
 means: via Document Upload Tool
-date: 26 Nov 2026
+date: 28 Nov 2026
 addressee: |
   Department of the Treasury
   Internal Revenue Service
@@ -46,6 +46,10 @@ The taxpayer's financial statements document at least $2,250 in long-term, illiq
 The operating bank account statement below shows a balance of approximately $334. The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
 
 ![Operating bank account statement showing a balance of approximately $334](statement.png)
+
+The need to preserve operating cash is immediate. In two renewal notices dated November 28, 2026 (UTC), the taxpayer's domain registrar, Spaceship, advised that tad3.io would expire in seven days and offeringsinfo.com in eight days (approximately December 5 and 6, respectively). The notices quote annual renewal charges of $51.75 and $10.88, respectively, totaling $62.63 before any applicable taxes and fees. Automatic renewal is disabled for both registrations.[^upcoming-domain-renewals] These two charges alone represent approximately 18.8% of the documented $334 operating-account balance. The taxpayer requests that at least $62.63, plus applicable taxes and fees, remain available for these identified renewals, without prejudice to its request to preserve sufficient funds for other necessary obligations. These expenditures maintain existing corporate assets and functionality rather than acquire new assets; permitting the registrations to lapse could impair corporate value and thereby diminish resources available for eventual collection.
+
+[^upcoming-domain-renewals]: Spaceship, email notices dated November 28, 2026, 00:05 UTC, _Your tad3.io will expire in 7 days_ ($51.75) and _Your offeringsinfo.com will expire in 8 days_ ($10.88). Each identifies a one-year billing cycle, disabled automatic renewal, and possible additional taxes and fees. The notices are renewal warnings, not proof of payment.
 
 A collection action that deprives the taxpayer of the cash needed to pay those renewals risks the permanent loss of significant corporate assets. The documented value of the domain portfolio is not itself available operating cash. Preserving sufficient liquidity to renew the registrations would protect existing corporate value and resources from which the taxpayer may ultimately satisfy its obligations. The taxpayer requests that the amount and timing of upcoming renewal charges be considered in assessing the appropriateness of the levy.
 
@@ -131,6 +135,8 @@ The taxpayer has changed its corporate address, as reflected in its transfer-age
 [^transfer-agent-registration]: Transfer-agent registration filing with the Commission, _available at_ https://www.sec.gov/Archives/edgar/data/1846058/000184605826000008/xslFTA1X01/primary_doc.xml.
 
 [^form-8822b]: Form 8822-B, Change of Address or Responsible Party — Business, _available at_ https://github.com/blocktransfer/treasury-cases/blob/eb265c6b2eac897f1f18bcc8e64e2fcab396e3d5/case-1/corresp/f8822b.pdf.
+
+On November 25, 2026, the taxpayer also attempted to contact the Service by telephone three times, at 1:42 PM, 1:44 PM, and 1:54 PM. The taxpayer was unable to get through the automated telephone system to update its mailing address.
 
 Respectfully submitted,
 
