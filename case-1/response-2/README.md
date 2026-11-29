@@ -136,8 +136,13 @@ The taxpayer has changed its corporate address, as reflected in its transfer-age
 
 [^form-8822b]: Form 8822-B, Change of Address or Responsible Party — Business, _available at_ https://github.com/blocktransfer/treasury-cases/blob/eb265c6b2eac897f1f18bcc8e64e2fcab396e3d5/case-1/corresp/f8822b.pdf.
 
-On November 25, 2026, the taxpayer also attempted to contact the Service by telephone at least three times starting at 1:42 PM ET. The taxpayer was unable to get through the automated telephone system to update its mailing address.
+On 25 Nov 2026, the taxpayer also attempted to contact the Service by telephone at least three times starting at 1:42 PM ET. The taxpayer was unable to get through the automated telephone system to update its mailing address. It shall be updated with an early corporate tax return.
 
-Respectfully submitted,
+In good faith,
 
+
+_____[SIGNATURE]____
+
+John Wooten
+Steward
 BlockTrans Syndicate
