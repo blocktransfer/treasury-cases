@@ -15,7 +15,7 @@ The taxpayer requests review of the appropriateness of a proposed or actual levy
 
 This appeal has an independent basis even if the Service ultimately sustains the underlying assessment. It concerns the timing, manner, and consequences of the collection action rather than a request that Appeals redetermine the penalty through CAP. The taxpayer separately disputes the 2025 Form 1120-S late-filing penalty in its November 13 response to Letter 1382C.[^response-1382c] That dispute and all independently available review rights are expressly reserved; nothing in this appeal concedes the validity or amount of the assessment.
 
-[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, _available at_ https://blocktransfer.org/ref/treasury/us/1.
+[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
 
 ## Collection while the Service is considering the taxpayer's submissions
 
@@ -136,12 +136,4 @@ Respectfully submitted,
 
 BlockTrans Syndicate
 
-## Working notes — not part of the appeal submission
-
-- The November 13 preliminary appeal identified the 2025 Statement of Profit, Loss, and Retained Earnings at https://wooten.link/_3 as a supporting financial exhibit. Confirm its relationship to the expanded appeal's exhibit at https://wooten.link/_4 before submission.
-- Confirm the exact language, dates, source, and subject of the 60-day and 90-day representations; obtain the corresponding letters and collection history. The repository does not establish that either representation was an enforceable promise to suspend collection.
-- Confirm the CAP receipt, any managerial conference, collection office, notice identifiers, tax periods covered, whether a levy was actually served, the service date and bank surrender status. The existing file records November 16 as the original filing date; no new filing is represented here.
-- Confirm the date of the supplied bank-account screenshot, whether the approximately $334 balance remains current, and whether any additional unrestricted cash is available; obtain dated domain-renewal invoices, franchise-tax due dates and charges, prior late-fee documentation, and any other necessary business expenses. Quantify the minimum cash needed and explain how retaining it facilitates eventual payment. Obtain current holdings, market quotations, acquisition costs, and estimated net liquidation proceeds to substantiate the asserted disadvantage of selling now.
-- The figures at https://wooten.link/_4#9 have been confirmed from the supplied excerpt: $14,230.21 in Stellar Lumens, $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens, totaling $16,496.49 in reported fair market value. Confirm the $556.53 in annual web-domain expenses at https://wooten.link/_4#10 before submission; the shortlink could not be independently retrieved during this revision. The monthly expense computation has been checked. Retain dated renewal invoices to substantiate actual upcoming payments.
 - Request access to the nonprivileged administrative file where applicable under 26 USC § 7803(e)(7) and IRM 8.24.1.3.1, without assuming the statutory advance-access requirements apply to every corporate taxpayer.
-- Keep any distinct CDP deadlines and remedies separate; do not assume a CAP request preserves a CDP hearing deadline or confers judicial review.
