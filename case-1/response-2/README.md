@@ -141,5 +141,3 @@ On November 25, 2026, the taxpayer also attempted to contact the Service by tele
 Respectfully submitted,
 
 BlockTrans Syndicate
-
-- Request access to the nonprivileged administrative file where applicable under 26 USC § 7803(e)(7) and IRM 8.24.1.3.1, without assuming the statutory advance-access requirements apply to every corporate taxpayer.
