@@ -1,7 +1,7 @@
 ```
 title: Collection Appeal Request, Box 15 — Additional Pages
 means: via Document Upload Tool
-date: 26 Nov 2026
+date: 28 Nov 2026
 addressee: |
   Department of the Treasury
   Internal Revenue Service
@@ -46,6 +46,10 @@ The taxpayer's financial statements document at least $2,250 in long-term, illiq
 The operating bank account statement below shows a balance of approximately $334. The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
 
 ![Operating bank account statement showing a balance of approximately $334](statement.png)
+
+The need to preserve operating cash is immediate. In two renewal notices dated November 28, 2026 (UTC), the taxpayer's domain registrar, Spaceship, advised that tad3.io would expire in seven days and offeringsinfo.com in eight days (approximately December 5 and 6, respectively). The notices quote annual renewal charges of $51.75 and $10.88, respectively, totaling $62.63 before any applicable taxes and fees. Automatic renewal is disabled for both registrations.[^upcoming-domain-renewals] These two charges alone represent approximately 18.8% of the documented $334 operating-account balance. The taxpayer requests that at least $62.63, plus applicable taxes and fees, remain available for these identified renewals, without prejudice to its request to preserve sufficient funds for other necessary obligations. These expenditures maintain existing corporate assets and functionality rather than acquire new assets; permitting the registrations to lapse could impair corporate value and thereby diminish resources available for eventual collection.
+
+[^upcoming-domain-renewals]: Spaceship, email notices dated November 28, 2026, 00:05 UTC, _Your tad3.io will expire in 7 days_ ($51.75) and _Your offeringsinfo.com will expire in 8 days_ ($10.88). Each identifies a one-year billing cycle, disabled automatic renewal, and possible additional taxes and fees. The notices are renewal warnings, not proof of payment.
 
 A collection action that deprives the taxpayer of the cash needed to pay those renewals risks the permanent loss of significant corporate assets. The documented value of the domain portfolio is not itself available operating cash. Preserving sufficient liquidity to renew the registrations would protect existing corporate value and resources from which the taxpayer may ultimately satisfy its obligations. The taxpayer requests that the amount and timing of upcoming renewal charges be considered in assessing the appropriateness of the levy.
 
@@ -143,7 +147,7 @@ BlockTrans Syndicate
 - The November 13 preliminary appeal identified the 2025 Statement of Profit, Loss, and Retained Earnings at https://wooten.link/_3 as a supporting financial exhibit. Confirm its relationship to the expanded appeal's exhibit at https://wooten.link/_4 before submission.
 - Confirm the exact language, dates, source, and subject of the 60-day and 90-day representations; obtain the corresponding letters and collection history. The repository does not establish that either representation was an enforceable promise to suspend collection.
 - Confirm the CAP receipt, any managerial conference, collection office, notice identifiers, tax periods covered, whether a levy was actually served, the service date and bank surrender status. The existing file records November 16 as the original filing date; no new filing is represented here.
-- Confirm the date of the supplied bank-account screenshot, whether the approximately $334 balance remains current, and whether any additional unrestricted cash is available; obtain dated domain-renewal invoices, franchise-tax due dates and charges, prior late-fee documentation, and any other necessary business expenses. Quantify the minimum cash needed and explain how retaining it facilitates eventual payment. Obtain current holdings, market quotations, acquisition costs, and estimated net liquidation proceeds to substantiate the asserted disadvantage of selling now.
+- Confirm the date of the supplied bank-account screenshot, whether the approximately $334 balance remains current, and whether any additional unrestricted cash is available; attach the two November 28 registrar renewal notices, confirm actual renewal deadlines and charges, obtain evidence of other upcoming domain renewals, franchise-tax due dates and charges, prior late-fee documentation, and any other necessary business expenses. Quantify the minimum cash needed and explain how retaining it facilitates eventual payment. Obtain current holdings, market quotations, acquisition costs, and estimated net liquidation proceeds to substantiate the asserted disadvantage of selling now.
 - The figures at https://wooten.link/_4#9 have been confirmed from the supplied excerpt: $14,230.21 in Stellar Lumens, $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens, totaling $16,496.49 in reported fair market value. Confirm the $556.53 in annual web-domain expenses at https://wooten.link/_4#10 before submission; the shortlink could not be independently retrieved during this revision. The monthly expense computation has been checked. Retain dated renewal invoices to substantiate actual upcoming payments.
 - Request access to the nonprivileged administrative file where applicable under 26 USC § 7803(e)(7) and IRM 8.24.1.3.1, without assuming the statutory advance-access requirements apply to every corporate taxpayer.
 - Keep any distinct CDP deadlines and remedies separate; do not assume a CAP request preserves a CDP hearing deadline or confers judicial review.
