@@ -124,7 +124,9 @@ For the foregoing reasons, the taxpayer respectfully requests that Appeals:
 3. Decline to sustain an inappropriate proposed levy or direct release of an existing levy to the extent authorized and warranted, including partial release, under 26 USC § 6343(a)(1)(B) or (D); address the taxpayer's statutory objection to the individual-taxpayer restriction if relief under subparagraph (D) is denied on that basis.
 4. Identify the current status of collection, the basis for the determination, and any corrective action directed, and communicate the result in writing.
 
-If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP. The taxpayer requests that any requests for additional information be communicated in writing.
+If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP.
+
+The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries through written correspondence rather than by telephone, videoconference, or in-person conference.
 
 The taxpayer remains willing to furnish the relevant documentation and to address any properly established liability through the appropriate procedures. It requests that the Service not impose avoidable additional costs while resolving the disputed account.
 
