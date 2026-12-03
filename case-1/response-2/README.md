@@ -11,11 +11,13 @@ addressee: |
 
 ## Relief sought and scope of appeal
 
-The taxpayer requests review of the appropriateness of a proposed or actual levy. It requests that the Service refrain from proceeding with the levy, where doing so would better preserve its ability to meet its obligations and satisfy any properly determined federal tax liability.
+The taxpayer submits this Collection Appeals Program (CAP) request in response to Notice CP504B, dated November 9, 2026, a notice of intent to levy under 26 USC § 6331(d), concerning the disputed $510 late-filing penalty associated with its 2025 Form 1120-S.[^notice-cp504b] The taxpayer requests review of the appropriateness of the proposed or actual levy and asks that the Service refrain from proceeding with the levy where doing so would better preserve its ability to meet its obligations and satisfy any properly determined federal tax liability.
+
+[^notice-cp504b]: Notice CP504B, dated November 9, 2026, p. 8 of the compiled correspondence, _available at_ https://wooten.link/_2#8.
 
 This appeal has an independent basis even if the Service ultimately sustains the underlying assessment. It concerns the timing, manner, and consequences of the collection action rather than a request that Appeals redetermine the penalty through CAP. The taxpayer separately disputes the 2025 Form 1120-S late-filing penalty in its November 13 response to Letter 1382C.[^response-1382c] That dispute and all independently available review rights are expressly reserved; nothing in this appeal concedes the validity or amount of the assessment.
 
-[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.  TODODOOO FINAL URLINGI
+[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
 
 ## Collection while the Service is considering the taxpayer's submissions
 
@@ -99,7 +101,7 @@ Treasury's regulation, 26 CFR § 301.6343-1(b)(4)(i), adds an individual-taxpaye
 
 The taxpayer is a closely held S corporation with a single shareholder, John Wooten. The taxpayer submits that this ownership structure is particularly relevant to its request for economic-hardship relief: the economic consequences of a levy that impairs the corporation's ability to preserve its assets and meet its obligations ultimately affect a single individual rather than being distributed among multiple shareholders. The taxpayer requests that Appeals consider this circumstance in assessing the hardship resulting from the levy, without disregarding the corporation's separate legal existence. The fact of sole ownership is presented here as a basis for collection relief, not as a request in this proceeding to redetermine the shareholder count used to calculate the penalty under 26 USC § 6699. The taxpayer's separate challenge to that calculation remains expressly reserved in its November 13 response to Letter 1382C.[^response-1382c-shareholder-count]
 
-[^response-1382c-shareholder-count]: Taxpayer's November 13, 2026 response to Letter 1382C, concerning the disputed shareholder count, _available at_ https://blocktransfer.org/ref/treasury/4.
+[^response-1382c-shareholder-count]: Taxpayer's November 13, 2026 response to Letter 1382C, concerning the disputed shareholder count, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
 
 The same statutory argument was advanced in *Lindsay Manor Nursing Home, Inc. v. Commissioner* and *Seminole Nursing Home, Inc. v. Commissioner*.[^corporate-levy-relief] Although the former decision was vacated and the latter upheld the regulation under the then-applicable *Chevron* framework, the Supreme Court has since overruled that framework in *Loper Bright Enterprises v. Raimondo*. A reviewing court must exercise independent judgment concerning the scope of Treasury's statutory authority, rather than defer merely because the statute is ambiguous.[^loper-bright] The taxpayer maintains that the better reading of the statute gives effect to Congress's express definition of taxpayer and preserves this objection to the regulatory exclusion.
 
@@ -124,7 +126,11 @@ For the foregoing reasons, the taxpayer respectfully requests that Appeals:
 3. Decline to sustain an inappropriate proposed levy or direct release of an existing levy to the extent authorized and warranted, including partial release, under 26 USC § 6343(a)(1)(B) or (D); address the taxpayer's statutory objection to the individual-taxpayer restriction if relief under subparagraph (D) is denied on that basis.
 4. Identify the current status of collection, the basis for the determination, and any corrective action directed, and communicate the result in writing.
 
-If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP. The taxpayer requests that any requests for additional information be communicated in writing.
+If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP.
+
+The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries through written correspondence rather than by telephone, videoconference, or in-person conference.[^written-conference]
+
+[^written-conference]: IRM 8.24.1.3(7), CAP Appeals (recognizing correspondence as a method of resolving CAP cases); IRM 8.6.1.5.1(1), Conference Practice (recognizing correspondence as a conference option).
 
 The taxpayer remains willing to furnish the relevant documentation and to address any properly established liability through the appropriate procedures. It requests that the Service not impose avoidable additional costs while resolving the disputed account.
 
