@@ -128,7 +128,9 @@ For the foregoing reasons, the taxpayer respectfully requests that Appeals:
 
 If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP.
 
-The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries through written correspondence rather than by telephone, videoconference, or in-person conference.
+The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries through written correspondence rather than by telephone, videoconference, or in-person conference.[^written-conference]
+
+[^written-conference]: IRM 8.24.1.3(7), CAP Appeals (recognizing correspondence as a method of resolving CAP cases); IRM 8.6.1.5.1(1), Conference Practice (recognizing correspondence as a conference option).
 
 The taxpayer remains willing to furnish the relevant documentation and to address any properly established liability through the appropriate procedures. It requests that the Service not impose avoidable additional costs while resolving the disputed account.
 
