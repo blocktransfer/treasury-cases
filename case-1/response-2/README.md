@@ -11,7 +11,9 @@ addressee: |
 
 ## Relief sought and scope of appeal
 
-The taxpayer requests review of the appropriateness of a proposed or actual levy. It requests that the Service refrain from proceeding with the levy, where doing so would better preserve its ability to meet its obligations and satisfy any properly determined federal tax liability.
+The taxpayer submits this Collection Appeals Program (CAP) request in response to Notice CP504B, dated November 9, 2026, a notice of intent to levy under 26 USC § 6331(d), concerning the disputed $510 late-filing penalty associated with its 2025 Form 1120-S.[^notice-cp504b] The taxpayer requests review of the appropriateness of the proposed or actual levy and asks that the Service refrain from proceeding with the levy where doing so would better preserve its ability to meet its obligations and satisfy any properly determined federal tax liability.
+
+[^notice-cp504b]: Notice CP504B, dated November 9, 2026, p. 8 of the compiled correspondence, _available at_ https://wooten.link/_2#8.
 
 This appeal has an independent basis even if the Service ultimately sustains the underlying assessment. It concerns the timing, manner, and consequences of the collection action rather than a request that Appeals redetermine the penalty through CAP. The taxpayer separately disputes the 2025 Form 1120-S late-filing penalty in its November 13 response to Letter 1382C.[^response-1382c] That dispute and all independently available review rights are expressly reserved; nothing in this appeal concedes the validity or amount of the assessment.
 
