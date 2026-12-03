@@ -1,7 +1,6 @@
-99 UK case into law https://api.parliament.uk/historic-hansard/lords/1998/jul/29/civil-procedure-rules from Charles P Kinnell & Co Ltd v Harding, Wace & Co, [1918] 1 KB 405, 413
-recognizes judicial discretion to permit nonlawyer representation
+99 UK case into law https://api.parliament.uk/historic-hansard/lords/1998/jul/29/civil-procedure-rules from Charles P Kinnell & Co Ltd v Harding, Wace & Co, [1918] 1 KB 405, 413 recognizes judicial discretion to permit nonlawyer representation.
 
-unfarunatuly this will lead into actual lobbying ..
+Unfortunately, this will lead into actual lobbying..
 
 The _Access to Justice_ report, published in July 1996 by Lord Harry Woolf, was a comprehensive review of the civil justice system in England and Wales, commissioned by the Lord Chancellor in 1994.
 
@@ -33,7 +32,7 @@ This was subsequently implemented, in part, through [Civil Procedure Rule 39.6](
 
 ### Original materials
 
-- [1996 Access to Justice report — National Archives](https://webarchive.nationalarchives.gov.uk/20060213205513/http://www.dca.gov.uk/civil/final/contents.htm)
+- [1996 Access to Justice report - National Archives](https://webarchive.nationalarchives.gov.uk/20060213205513/http://www.dca.gov.uk/civil/final/contents.htm)
 - [Parliamentary debate, November 5, 1996](https://publications.parliament.uk/pa/ld199697/ldhansrd/vo961105/text/61105-04.htm)
 - [Irish Company Law Review Group report on corporate representation, March 2016, § 4.2](https://clrg.org/publications/clrg%20report%20companies%20before%20the%20courts.pdf#page=10)
 
