@@ -138,7 +138,7 @@ The taxpayer remains willing to furnish the relevant documentation and to addres
 
 ## Confirmation of updated mailing address
 
-The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The taxpayer has also received a change-of-address confirmation from the United States Postal Service (USPS), dated November 30, 2026, and identifying December 1, 2026, as the effective date.[^usps-change-of-address] Despite that confirmation and the taxpayer's direct submission of Form 8822-B on November 13, 2026,[^form-8822b] the updated address is still not reflected in the taxpayer's IRS account transcript, as shown below.
+The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The taxpayer has also received a change-of-address confirmation from the United States Postal Service, dated November 30, 2026, and identifying December 1, 2026, as the effective date.[^usps-change-of-address] Despite that confirmation and the taxpayer's direct submission of Form 8822-B on November 13, 2026,[^form-8822b] the updated address is still not reflected in the taxpayer's IRS account transcript, as shown below.
 
 ![IRS account transcript showing the address on record](transcript.png)
 
