@@ -154,8 +154,10 @@ On 25 Nov 2026, the taxpayer also attempted to contact the Service by telephone 
 
 In good faith,
 
-\_\_\_\_\_\[SIGNATURE\]\_\_\_\_
+[[signature]]
 
-John Wooten  
-Steward  
+John Wooten
+
+Steward
+
 BlockTrans Syndicate
