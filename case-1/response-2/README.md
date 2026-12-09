@@ -1,7 +1,7 @@
 ```
 title: Collection Appeal Request, Box 15 — Additional Pages
 means: via Document Upload Tool
-date: 28 Nov 2026
+date: 9 Dec 2026
 addressee: |
   Department of the Treasury
   Internal Revenue Service
@@ -49,17 +49,17 @@ The operating bank account statement below shows a balance of approximately $334
 
 ![Operating bank account statement showing a balance of approximately $334](statement.png)
 
-The need to preserve operating cash is immediate. In two renewal notices dated November 28, 2026 (UTC), the taxpayer's domain registrar, Spaceship, advised that tad3.io would expire in seven days and offeringsinfo.com in eight days (approximately December 5 and 6, respectively). The notices quote annual renewal charges of $51.75 and $10.88, respectively, totaling $62.63 before any applicable taxes and fees. Automatic renewal is disabled for both registrations.[^upcoming-domain-renewals] These two charges alone represent approximately 18.8% of the documented $334 operating-account balance. The taxpayer requests that at least $62.63, plus applicable taxes and fees, remain available for these identified renewals, without prejudice to its request to preserve sufficient funds for other necessary obligations. These expenditures maintain existing corporate assets and functionality rather than acquire new assets; permitting the registrations to lapse could impair corporate value and thereby diminish resources available for eventual collection.
+The need to preserve operating cash is illustrated by recent renewal obligations. In two renewal notices dated November 28, 2026 (UTC), the taxpayer's domain registrar, Spaceship, advised that tad3.io would expire in seven days and offeringsinfo.com in eight days (approximately December 5 and 6, respectively). The notices quote annual renewal charges of $51.75 and $10.88, respectively, totaling $62.63 before any applicable taxes and fees. Automatic renewal is disabled for both registrations.[^upcoming-domain-renewals] These two charges alone represent approximately 18.8% of the documented $334 operating-account balance. To the extent that these renewal obligations remain outstanding or require recovery of the registrations, the taxpayer requests that sufficient funds remain available to meet the actual charges, without prejudice to its request to preserve funds for other necessary obligations. These expenditures maintain existing corporate assets and functionality rather than acquire new assets; permitting the registrations to lapse could impair corporate value and thereby diminish resources available for eventual collection.
 
 [^upcoming-domain-renewals]: Spaceship, email notices dated November 28, 2026, 00:05 UTC, _Your tad3.io will expire in 7 days_ ($51.75) and _Your offeringsinfo.com will expire in 8 days_ ($10.88). Each identifies a one-year billing cycle, disabled automatic renewal, and possible additional taxes and fees. The notices are renewal warnings, not proof of payment.
 
-A collection action that deprives the taxpayer of the cash needed to pay those renewals risks the permanent loss of significant corporate assets. The documented value of the domain portfolio is not itself available operating cash. Preserving sufficient liquidity to renew the registrations would protect existing corporate value and resources from which the taxpayer may ultimately satisfy its obligations. The taxpayer requests that the amount and timing of upcoming renewal charges be considered in assessing the appropriateness of the levy.
+A collection action that deprives the taxpayer of the cash needed to pay those renewals risks the permanent loss of significant corporate assets. The documented value of the domain portfolio is not itself available operating cash. Preserving sufficient liquidity to renew the registrations would protect existing corporate value and resources from which the taxpayer may ultimately satisfy its obligations. The taxpayer requests that the amount and timing of renewal charges, including any outstanding or future charges, be considered in assessing the appropriateness of the levy.
 
 ### Timely payment of franchise taxes and other corporate obligations
 
 State franchise taxes and other corporate compliance charges have fixed deadlines. Inability to pay on time can trigger additional fees, interest, or administrative expense. The consequence of diverting cash from these obligations is not necessarily a reduction in the taxpayer's aggregate liabilities: it can instead create new liabilities to other authorities and diminish the cash available for future federal payments.
 
-This concern reflects the taxpayer's actual experience. In a prior year, a franchise-tax obligation was paid late, increasing the total cost of meeting that obligation by $200. The taxpayer's 2025 Statement of Profit, Loss, and Retained Earnings includes this in the $430.63 in Taxes and Licenses, alongiside $556.53 in Web Domains.[^2025-domain-expenses] These figures establish the reported categories of recurring corporate expenditure.
+This concern reflects the taxpayer's actual experience. In a prior year, a franchise-tax obligation was paid late, increasing the total cost of meeting that obligation by $200. The taxpayer's 2025 Statement of Profit, Loss, and Retained Earnings includes this in the $430.63 in Taxes and Licenses, alongside $556.53 in Web Domains.[^2025-domain-expenses] These figures establish the reported categories of recurring corporate expenditure.
 
 The prior delay illustrates why payment timing matters independently of the merits of the federal assessment.
 
@@ -87,7 +87,7 @@ The taxpayer requests that Appeals determine whether it can pay the disputed ass
 
 ### Scope of CAP review
 
-Under IRM 8.24.1.2 and 8.24.1.3.8, Appeals must consider whether the proposed or existing levy is appropriate in light of the applicable law, regulations, policy, procedures, and the facts of this case. The taxpayer asks Appeals to consider whether taking money  now would undermine the Service's ability to collect the liability later, and to direct corrective action if the levy is inappropriate.
+Under IRM 8.24.1.2 and 8.24.1.3.8, Appeals must consider whether the proposed or existing levy is appropriate in light of the applicable law, regulations, policy, procedures, and the facts of this case. The taxpayer asks Appeals to consider whether taking money now would undermine the Service's ability to collect the liability later, and to direct corrective action if the levy is inappropriate.
 
 The taxpayer recognizes that CAP does not provide a general forum to negotiate alternative collection arrangements or determine the underlying liability. Any separate installment agreement or other collection alternative would be a matter for Collection under the relevant procedures. The availability of such arrangements may be relevant to the appropriateness of the action under review, but the relief sought here concerns the levy itself.
 
@@ -125,7 +125,7 @@ The taxpayer requests prompt confirmation of the status of the CAP request and a
 
 For the foregoing reasons, the taxpayer respectfully requests that Appeals:
 
-1. Review the appropriateness of th levy, including the Service's collection chronology and any applicable restrictions on collection.
+1. Review the appropriateness of the levy, including the Service's collection chronology and any applicable restrictions on collection.
 2. Consider the actual operational expenses, near-term deadlines, and liquidity evidence in determining whether the levy impairs rather than facilitates ultimate collection.
 3. Decline to sustain an inappropriate proposed levy or direct release of an existing levy to the extent authorized and warranted, including partial release, under 26 USC § 6343(a)(1)(B) or (D); address the taxpayer's statutory objection to the individual-taxpayer restriction if relief under subparagraph (D) is denied on that basis.
 4. Identify the current status of collection, the basis for the determination, and any corrective action directed, and communicate the result in writing.
@@ -140,7 +140,7 @@ The taxpayer remains willing to furnish the relevant documentation and to addres
 
 ## Confirmation of updated mailing address
 
-The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The updated address is not yet reflected in the taxpayer's IRS account transcript. The taxpayer requests that the Service process its Form 8822-B[^form-8822b] zsubmitted 13 Nov 2026 and confirm in writing that its records have been updated and that all subsequent notices and correspondence will be mailed to the new corporate address, so that the taxpayer may receive them and respond within the applicable deadlines.
+The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The updated address is not yet reflected in the taxpayer's IRS account transcript. The taxpayer requests that the Service process its Form 8822-B[^form-8822b] submitted 13 Nov 2026 and confirm in writing that its records have been updated and that all subsequent notices and correspondence will be mailed to the new corporate address, so that the taxpayer may receive them and respond within the applicable deadlines.
 
 [^transfer-agent-registration]: Transfer-agent registration filing with the Commission, _available at_ https://www.sec.gov/Archives/edgar/data/1846058/000184605826000008/xslFTA1X01/primary_doc.xml.
 
