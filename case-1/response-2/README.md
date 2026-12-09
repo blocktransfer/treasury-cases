@@ -138,9 +138,15 @@ The taxpayer remains willing to furnish the relevant documentation and to addres
 
 ## Confirmation of updated mailing address
 
-The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The updated address is not yet reflected in the taxpayer's IRS account transcript. The taxpayer requests that the Service process its Form 8822-B[^form-8822b] submitted 13 Nov 2026 and confirm in writing that its records have been updated and that all subsequent notices and correspondence will be mailed to the new corporate address, so that the taxpayer may receive them and respond within the applicable deadlines.
+The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The taxpayer has also received a change-of-address confirmation from the United States Postal Service, dated November 30, 2026, and identifying December 1, 2026, as the effective date.[^usps-change-of-address] Despite that confirmation and the taxpayer's direct submission of Form 8822-B on November 13, 2026,[^form-8822b] the updated address is still not reflected in the taxpayer's IRS account transcript, as shown below.
+
+![IRS account transcript showing the address on record](transcript.png)
+
+The taxpayer requests that the Service process its address-change request and confirm in writing that its records have been updated and that all subsequent notices and correspondence will be mailed to the new corporate address, so that the taxpayer may receive them and respond within the applicable deadlines.
 
 [^transfer-agent-registration]: Transfer-agent registration filing with the Commission, _available at_ https://wooten.link/_5.
+
+[^usps-change-of-address]: United States Postal Service, change-of-address confirmation dated November 30, 2026, effective December 1, 2026, _available at_ https://wooten.link/_6.
 
 [^form-8822b]: Form 8822-B, Change of Address or Responsible Party — Business, _available at_ https://github.com/blocktransfer/treasury-cases/blob/eb265c6b2eac897f1f18bcc8e64e2fcab396e3d5/case-1/corresp/f8822b.pdf.
 
