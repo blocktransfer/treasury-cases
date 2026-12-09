@@ -17,7 +17,7 @@ The taxpayer submits this Collection Appeals Program (CAP) request in response t
 
 This appeal has an independent basis even if the Service ultimately sustains the underlying assessment. It concerns the timing, manner, and consequences of the collection action rather than a request that Appeals redetermine the penalty through CAP. The taxpayer separately disputes the 2025 Form 1120-S late-filing penalty in its November 13 response to Letter 1382C.[^response-1382c] That dispute and all independently available review rights are expressly reserved; nothing in this appeal concedes the validity or amount of the assessment.
 
-[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
+[^response-1382c]: Taxpayer's November 13, 2026 response to Letter 1382C, including the disputed shareholder count, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
 
 ## Collection while the Service is considering the taxpayer's submissions
 
@@ -41,9 +41,9 @@ Domain registrations must be renewed on their own deadlines. Domains used for we
 
 The taxpayer's financial statements document at least $2,250 in long-term, illiquid web-domain assets.[^2025-return-assets] Maintaining those assets requires timely renewal payments. The following page reports $556.53 in annual web-domain expenses,[^2025-domain-expenses] equivalent to an average monthly expense of $46.38 ($556.53 ÷ 12 = $46.3775, rounded to the nearest cent), independently of other operating expenses.
 
-[^2025-return-assets]: 2025 Form 1120-S, https://wooten.link/_4#9, fair market value of assets, _available at_ https://wooten.link/_4.
+[^2025-return-assets]: 2025 Form 1120-S, p. 9, fair market value of assets, including noncash assets, _available at_ https://wooten.link/_4#9.
 
-[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p. 10, Web Domains, _available at_ https://wooten.link/_4#10.
+[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p. 10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4#10.
 
 The operating bank account statement below shows a balance of approximately $334. The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
 
@@ -59,9 +59,7 @@ A collection action that deprives the taxpayer of the cash needed to pay those r
 
 State franchise taxes and other corporate compliance charges have fixed deadlines. Inability to pay on time can trigger additional fees, interest, or administrative expense. The consequence of diverting cash from these obligations is not necessarily a reduction in the taxpayer's aggregate liabilities: it can instead create new liabilities to other authorities and diminish the cash available for future federal payments.
 
-This concern reflects the taxpayer's actual experience. In a prior year, a franchise-tax obligation was paid late, increasing the total cost of meeting that obligation by $200. The taxpayer's 2025 Statement of Profit, Loss, and Retained Earnings includes this in the $430.63 in Taxes and Licenses, alongiside $556.53 in Web Domains.[^2025-taxes-and-licenses] These figures establish the reported categories of recurring corporate expenditure.
-
-[^2025-taxes-and-licenses]: 2025 Statement of Profit, Loss, and Retained Earnings, https://wooten.link/_4#10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4.
+This concern reflects the taxpayer's actual experience. In a prior year, a franchise-tax obligation was paid late, increasing the total cost of meeting that obligation by $200. The taxpayer's 2025 Statement of Profit, Loss, and Retained Earnings includes this in the $430.63 in Taxes and Licenses, alongiside $556.53 in Web Domains.[^2025-domain-expenses] These figures establish the reported categories of recurring corporate expenditure.
 
 The prior delay illustrates why payment timing matters independently of the merits of the federal assessment.
 
@@ -69,9 +67,7 @@ The prior delay illustrates why payment timing matters independently of the meri
 
 The taxpayer has received no revenue to date in 2026.
 
-The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (http://wooten.link/_1, pp. 1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens.[^2025-return-noncash-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
-
-[^2025-return-noncash-assets]: 2025 Form 1120-S, p. 9, fair market value of noncash assets, _available at_ https://wooten.link/_4#9.
+The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (http://wooten.link/_1, pp. 1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens.[^2025-return-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
 
 ### Current valuation and economic consequences of liquidation
 
@@ -115,9 +111,7 @@ The taxpayer independently invokes 26 USC § 6343(a)(1)(D), which provides for r
 
 Treasury's regulation, 26 CFR § 301.6343-1(b)(4)(i), adds an individual-taxpayer restriction absent from the statute. The taxpayer disputes that restriction: authority to prescribe regulations implementing levy relief does not authorize Treasury to narrow the class of taxpayers Congress expressly defined. Nor does the statutory context establish that economic hardship is necessarily confined to personal living expenses. Corporations can experience economic hardship when collection deprives them of the resources necessary to preserve productive assets, discharge mandatory obligations, and continue operating.
 
-The taxpayer is a closely held S corporation with a single shareholder, John Wooten. The taxpayer submits that this ownership structure is particularly relevant to its request for economic-hardship relief: the economic consequences of a levy that impairs the corporation's ability to preserve its assets and meet its obligations ultimately affect a single individual rather than being distributed among multiple shareholders. The taxpayer requests that Appeals consider this circumstance in assessing the hardship resulting from the levy, without disregarding the corporation's separate legal existence. The fact of sole ownership is presented here as a basis for collection relief, not as a request in this proceeding to redetermine the shareholder count used to calculate the penalty under 26 USC § 6699. The taxpayer's separate challenge to that calculation remains expressly reserved in its November 13 response to Letter 1382C.[^response-1382c-shareholder-count]
-
-[^response-1382c-shareholder-count]: Taxpayer's November 13, 2026 response to Letter 1382C, concerning the disputed shareholder count, _available at_ https://blocktransfer.org/ref/treasury/us/1.pdf.
+The taxpayer is a closely held S corporation with a single shareholder, John Wooten. The taxpayer submits that this ownership structure is particularly relevant to its request for economic-hardship relief: the economic consequences of a levy that impairs the corporation's ability to preserve its assets and meet its obligations ultimately affect a single individual rather than being distributed among multiple shareholders. The taxpayer requests that Appeals consider this circumstance in assessing the hardship resulting from the levy, without disregarding the corporation's separate legal existence. The fact of sole ownership is presented here as a basis for collection relief, not as a request in this proceeding to redetermine the shareholder count used to calculate the penalty under 26 USC § 6699. The taxpayer's separate challenge to that calculation remains expressly reserved in its November 13 response to Letter 1382C.[^response-1382c]
 
 The same statutory argument was advanced in *Lindsay Manor Nursing Home, Inc. v. Commissioner* and *Seminole Nursing Home, Inc. v. Commissioner*.[^corporate-levy-relief] Although the former decision was vacated and the latter upheld the regulation under the then-applicable *Chevron* framework, the Supreme Court has since overruled that framework in *Loper Bright Enterprises v. Raimondo*. A reviewing court must exercise independent judgment concerning the scope of Treasury's statutory authority, rather than defer merely because the statute is ambiguous.[^loper-bright] The taxpayer maintains that the better reading of the statute gives effect to Congress's express definition of taxpayer and preserves this objection to the regulatory exclusion.
 
