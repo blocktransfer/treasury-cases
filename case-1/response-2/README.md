@@ -2,7 +2,7 @@
 title: Collection Appeal Request, Box 15 — Additional Pages
 means: via Document Upload Tool
 date: 9 Dec 2026
-addressee: |
+addressee:
   Department of the Treasury
   Internal Revenue Service
   Attn: Collection Appeals Program
@@ -13,7 +13,7 @@ addressee: |
 
 The taxpayer submits this Collection Appeals Program (CAP) request in response to Notice CP504B, dated November 9, 2026, a notice of intent to levy under 26 USC § 6331(d), concerning the disputed $510 late-filing penalty associated with its 2025 Form 1120-S.[^notice-cp504b] The taxpayer requests review of the appropriateness of the proposed or actual levy and asks that the Service refrain from proceeding with the levy where doing so would better preserve its ability to meet its obligations and satisfy any properly determined federal tax liability.
 
-[^notice-cp504b]: Notice CP504B, dated November 9, 2026, p. 8 of the compiled correspondence, _available at_ https://wooten.link/_2#8.
+[^notice-cp504b]: Notice CP504B, dated November 9, 2026, p.8 of the compiled correspondence, _available at_ https://wooten.link/_2#8.
 
 This appeal has an independent basis even if the Service ultimately sustains the underlying assessment. It concerns the timing, manner, and consequences of the collection action rather than a request that Appeals redetermine the penalty through CAP. The taxpayer separately disputes the 2025 Form 1120-S late-filing penalty in its November 13 response to Letter 1382C.[^response-1382c] That dispute and all independently available review rights are expressly reserved; nothing in this appeal concedes the validity or amount of the assessment.
 
@@ -28,7 +28,7 @@ The taxpayer also recalls receiving differing representations from the Service c
 The taxpayer requests that Appeals examine the applicable correspondence, account history, collection holds, and telephone-contact records to determine:
 
 - What the 60-day and 90-day periods referred to, when each period began, and what the Service communicated about collection during those periods;
-- Whether a collection hold was requested, entered, extended, removed, or allowed to expire, and the date and reason for any such action;
+- Whether a collection hold was requested, entered, extended, removed, or allowed to expire, and the date and reason for any such action; and
 - Whether the collection office considered the pending abatement request and the November 13 response before deciding to proceed.
 
 ## Independent grounds for opposing the levy
@@ -41,9 +41,9 @@ Domain registrations must be renewed on their own deadlines. Domains used for we
 
 The taxpayer's financial statements document at least $2,250 in long-term, illiquid web-domain assets.[^2025-return-assets] Maintaining those assets requires timely renewal payments. The following page reports $556.53 in annual web-domain expenses,[^2025-domain-expenses] equivalent to an average monthly expense of $46.38 ($556.53 ÷ 12 = $46.3775, rounded to the nearest cent), independently of other operating expenses.
 
-[^2025-return-assets]: 2025 Form 1120-S, p. 9, fair market value of assets, including noncash assets, _available at_ https://wooten.link/_4#9.
+[^2025-return-assets]: 2025 Form 1120-S, p.9, fair market value of assets, including noncash assets, _available at_ https://wooten.link/_4#9.
 
-[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p. 10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4#10.
+[^2025-domain-expenses]: 2025 Statement of Profit, Loss, and Retained Earnings, p.10, Taxes and Licenses and Web Domains, _available at_ https://wooten.link/_4#10.
 
 The operating bank account statement below shows a balance of approximately $334. The disputed $510 penalty exceeds the balance shown. A levy that takes the available balance would leave no cash in that account to pay domain renewal charges as they come due.
 
@@ -55,7 +55,7 @@ The need to preserve operating cash is illustrated by recent renewal obligations
 
 To the extent that recovery of the registrations remains possible, the taxpayer requests that sufficient funds remain available to meet the actual charges, without prejudice to its request to preserve funds for other necessary obligations. These expenditures would preserve existing corporate assets and functionality rather than acquire new assets. We would be better able to operate with a view towards future revenue should we be allowed to continue paying for these assets using operating cash.
 
-[^upcoming-domain-renewals]: Spaceship, email notices dated November 28, 2026, 00:05 UTC, _Your tad3.io will expire in 7 days_ ($51.75) and _Your offeringsinfo.com will expire in 8 days_ ($10.88). Each identifies a one-year billing cycle, disabled automatic renewal, and possible additional taxes and fees. The forgoing collection action threatens this asset.
+[^upcoming-domain-renewals]: Spaceship, email notices dated November 28, 2026, 00:05 UTC, _Your tad3.io will expire in 7 days_ ($51.75) and _Your offeringsinfo.com will expire in 8 days_ ($10.88). Each identifies a one-year billing cycle, disabled automatic renewal, and possible additional taxes and fees. The forgoing collection action threatens these assets.
 
 A collection action that deprives the taxpayer of the cash needed to recover the expired registrations or renew its remaining domains risks permanent loss of corporate assets. The documented value of the domain portfolio is not itself available operating cash. Preserving sufficient liquidity for recovery, where possible, and timely renewals would protect corporate value and resources from which the taxpayer may ultimately satisfy its obligations. The taxpayer requests that the amount and timing of recovery and renewal charges be considered in assessing the appropriateness of the levy.
 
@@ -71,7 +71,7 @@ The prior delay illustrates why payment timing matters independently of the meri
 
 The taxpayer has received no revenue to date in 2026.
 
-The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (https://wooten.link/_1, pp. 1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens.[^2025-return-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
+The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (https://wooten.link/_1, pp.1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the `blocktransfer.com` domain, and $16.28 in FxDAO tokens.[^2025-return-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
 
 ### Current valuation and economic consequences of liquidation
 
@@ -122,7 +122,7 @@ For the foregoing reasons, the taxpayer respectfully requests that Appeals:
 
 If the required Collection managerial review has not yet occurred, the taxpayer requests that it be arranged and, if the matter remains unresolved, that this request and its supporting materials be forwarded to the Independent Office of Appeals under CAP.
 
-The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries through written correspondence rather than by telephone, videoconference, or in-person conference.[^written-conference]
+The taxpayer requests that all communications in connection with this appeal, including any Appeals conference, requests for additional information, and the final determination, be conducted exclusively in writing. The taxpayer elects to present its arguments and respond to any inquiries exclusively through written correspondence rather than by telephone, videoconference, or in-person conference.[^written-conference]
 
 [^written-conference]: IRM 8.24.1.3(7), CAP Appeals (recognizing correspondence as a method of resolving CAP cases); IRM 8.6.1.5.1(1), Conference Practice (recognizing correspondence as a conference option).
 
@@ -130,7 +130,7 @@ The taxpayer remains willing to furnish the relevant documentation and to addres
 
 ## Confirmation of updated mailing address
 
-The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The taxpayer has also received a change-of-address confirmation from the United States Postal Service, dated November 30, 2026, and identifying December 1, 2026, as the effective date.[^usps-change-of-address] Despite that confirmation and the taxpayer's direct submission of Form 8822-B on November 13, 2026,[^form-8822b] the updated address is still not reflected in the taxpayer's IRS account transcript, as shown below.
+The taxpayer has changed its corporate address, as reflected in its transfer-agent registration filing with the Commission.[^transfer-agent-registration] The taxpayer has also received a change-of-address confirmation from the United States Postal Service, dated November 30, 2026, and identifying December 1, 2026, as the effective date.[^usps-change-of-address] Despite that confirmation and the taxpayer's direct submission of Form 8822-B on 13 Nov 2026, the updated address is still not reflected in the taxpayer's IRS account transcript, as shown below.
 
 ![IRS account transcript showing the address on record](transcript.png)
 
@@ -139,8 +139,6 @@ The taxpayer requests that the Service process its address-change request and co
 [^transfer-agent-registration]: Transfer-agent registration filing with the Commission, _available at_ https://wooten.link/_5.
 
 [^usps-change-of-address]: United States Postal Service, change-of-address confirmation dated November 30, 2026, effective December 1, 2026, _available at_ https://wooten.link/_6.
-
-[^form-8822b]: Form 8822-B, Change of Address or Responsible Party — Business, _available at_ https://github.com/blocktransfer/treasury-cases/blob/eb265c6b2eac897f1f18bcc8e64e2fcab396e3d5/case-1/corresp/f8822b.pdf.
 
 On 25 Nov 2026, the taxpayer also attempted to contact the Service by telephone at least three times starting at 1:42 PM ET. The taxpayer was unable to get through the automated telephone system to update its mailing address. The taxpayer will also report its updated address on its next corporate tax return.
 
