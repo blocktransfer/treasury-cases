@@ -67,7 +67,7 @@ The prior delay illustrates why payment timing matters independently of the meri
 
 The taxpayer has received no revenue to date in 2026.
 
-The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (http://wooten.link/_1, pp. 1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens.[^2025-return-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
+The taxpayer's 2025 Form 1120-S Tax Return Transcript, dated October 26, 2026 (https://wooten.link/_1, pp. 1–2), reports no gross receipts, $1,000 in other income, $1,696 in total deductions, and an ordinary loss of $696 for the tax year. The return reports $17,505 in total assets at year-end, but the value of those assets does not establish the amount of cash available to pay the disputed $510 penalty. Page 9 of the taxpayer's 2025 return reports noncash assets with a total fair market value of $16,496.49: $14,230.21 in Stellar Lumens (XLM), $2,250 in the blocktransfer.com domain, and $16.28 in FxDAO tokens.[^2025-return-assets] Stellar Lumens alone account for approximately 81% of the $17,505 in total year-end assets reported in the transcript. The taxpayer holds its Stellar Lumens as a long-term capital investment, rather than as cash available for ordinary corporate expenses. Its domain asset likewise is not equivalent to unrestricted operating cash.
 
 ### Current valuation and economic consequences of liquidation
 
@@ -115,11 +115,9 @@ The same statutory argument was advanced in *Lindsay Manor Nursing Home, Inc. v.
 
 The taxpayer requests consideration of the actual economic hardship documented above and a full or partial release under subparagraph (D) to the extent legally available. If Appeals concludes that the existing regulation forecloses this ground, the taxpayer requests a written explanation of that determination. Independently, the taxpayer maintains its request under subparagraph (B), which does not depend on the resolution of the regulatory challenge.
 
-
 ## Preservation of the status quo pending review
 
 The taxpayer requests prompt confirmation of the status of the CAP request and any applicable collection stay. IRM 5.1.9.4 contains procedural conditions governing CAP requests in field collection, including circumstances under which collection may resume. The taxpayer requests that the Service identify the procedures applicable to the office handling this case and observe any stay required by those procedures.
-
 
 ## Requested determination
 
@@ -146,7 +144,7 @@ The taxpayer has changed its corporate address, as reflected in its transfer-age
 
 [^form-8822b]: Form 8822-B, Change of Address or Responsible Party — Business, _available at_ https://github.com/blocktransfer/treasury-cases/blob/eb265c6b2eac897f1f18bcc8e64e2fcab396e3d5/case-1/corresp/f8822b.pdf.
 
-On 25 Nov 2026, the taxpayer also attempted to contact the Service by telephone at least three times starting at 1:42 PM ET. The taxpayer was unable to get through the automated telephone system to update its mailing address. It shall be updated with an early corporate tax return.
+On 25 Nov 2026, the taxpayer also attempted to contact the Service by telephone at least three times starting at 1:42 PM ET. The taxpayer was unable to get through the automated telephone system to update its mailing address. The taxpayer will also report its updated address on its next corporate tax return.
 
 In good faith,
 
